@@ -1,0 +1,6 @@
+{
+  "name": "Márcia Decorações",
+  "description": "Conheça a Márcia Decorações. Locação e venda de kits de decoração em Arinos, Minas Gerais. Entre em contato e consulte as opções disponíveis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
